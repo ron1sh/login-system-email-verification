@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.*
+
+# Build
+dist/
+build/
+
+# Prisma
+backend/generated/prisma
+
+# Logs
+*.log
+
+# OS
+.DS_Store
